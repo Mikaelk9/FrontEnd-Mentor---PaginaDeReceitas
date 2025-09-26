@@ -1,0 +1,181 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    font-family: "Outfit", sans-serif;
+    font-weight: 400;
+}
+
+.img {
+    max-width: 100%;
+    height: 200px;
+    background-image: url('./assets/images/image-omelette.jpeg');
+    background-size: cover;
+    background-position: 50% 50%;
+}
+
+.content {
+    margin: 40px 30px;
+}
+
+.container_title h1 {
+    font-family: "Young Serif", serif;
+    font-weight: 400;
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    line-height: 35px;
+}
+
+.container_title p {
+    margin-bottom: 20px;
+    color: hsl(30, 10%, 34%);
+    line-height: 24px;
+}
+
+.container_time {
+    background-color: hsl(330, 100%, 98%);
+    padding: 20px;
+    margin-top: 40px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+}
+
+.container_time h3 {
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: hsl(332, 51%, 32%);
+}
+
+.container_time ul {
+    padding: 0 25px;
+    line-height: 2rem;
+}
+
+.container_time ul span {
+    font-weight: 700;
+}
+
+.container_time ul li::marker {
+    color: hsl(332, 51%, 32%);
+    margin-right: 20px;
+    font-weight: bold;
+}
+
+.container_ingredients,
+.container_instructions {
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+
+}
+
+.container_ingredients h2,
+.container_instructions h2,
+.container_nutricion h2 {
+    font-family: "Young Serif", serif;
+    font-weight: 400;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: hsl(14, 45%, 36%);
+}
+
+.container_ingredients ul {
+    padding: 0 25px;
+    line-height: 2rem;
+    color: hsl(30, 10%, 34%);
+    margin-bottom: 20px;
+}
+
+.container_ingredients ul li::marker {
+    color: hsl(14, 45%, 36%);
+    margin-right: 20px;
+    font-weight: bold;
+}
+
+.container_instructions ol {
+    padding: 0 25px;
+    line-height: 2rem;
+    color: hsl(30, 10%, 34%);
+    margin-bottom: 20px;
+}
+
+.container_instructions span {
+    font-weight: 700;
+}
+
+.container_instructions ol li::marker {
+    color: hsl(14, 45%, 36%);
+    margin-right: 20px;
+    font-weight: bold;
+}
+
+.table_nutricion {
+    margin-top: 20px;
+    color: hsl(30, 10%, 34%);
+}
+
+.container_nutricion p {
+    color: hsl(30, 10%, 34%);
+}
+
+
+
+.table_content {
+    display: flex;
+    padding: 14px;
+}
+
+.table_content:nth-child(-n+3) {
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+.table_content div {
+    margin-left: 20px;
+    width: 50%;
+}
+
+.table_content div:nth-of-type(2) {
+    color: hsl(14, 45%, 36%);
+    font-weight: 700;
+}
+
+
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+    padding: 10px;
+}
+
+.attribution a {
+    color: hsl(14, 45%, 36%);
+    font-weight: 600;
+}
+
+
+@media screen and (min-width:601px) {
+
+    body {
+        background-color: hsl(30, 54%, 90%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 600px;
+        padding: 30px;
+        margin-top: 80px;
+        margin-bottom: 60px;
+        background-color: white;
+        border-radius: 15px;
+    }
+
+    .img {
+        max-width: 100%;
+        height: 300px;
+        border-radius: 15px;
+    }
+
+    .content {
+        margin: 40px 0;
+    }
+}
