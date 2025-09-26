@@ -8,12 +8,12 @@ Os desafios do [Frontend Mentor](https://www.frontendmentor.io) ajudam você a m
 
 ## O desafio
 
-Neste projeto, o desafio é construir este cartão de visualização da página de receitas e deixá-la o mais próximo possível do design original:
+Neste projeto, o desafio é construir esta página de receitas e deixá-la o mais próximo possível do design original:
 
 <img src="./preview.jpg" alt="Preview" width="600" />
 
 ## Visualização 
-Acesse o resultado final do desafio clicando em [Visualização Página De Receitas](https://front-end-mentor-cartao-blog.vercel.app)
+Acesse o resultado final do desafio clicando em [Visualização Página De Receitas](https://front-end-mentor-pagina-de-receitas.vercel.app)
 
 ## Tecnologias Usadas
 - Html
